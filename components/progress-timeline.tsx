@@ -5,8 +5,8 @@ import { useHappy } from "@/contexts/happy-context"
 
 const sections = [
   { id: 1, name: "Inicio", label: "Hero" },
-  { id: 2, name: "Problema", label: "Problem" },
-  { id: 3, name: "Solución", label: "Solution" },
+  { id: 2, name: "Solución", label: "Solution" },
+  { id: 3, name: "Problema", label: "Problem" },
   { id: 4, name: "Manu", label: "What is" },
   { id: 5, name: "Componentes", label: "Components" },
   { id: 6, name: "Capacidades", label: "Capabilities" },

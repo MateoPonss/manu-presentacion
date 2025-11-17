@@ -49,21 +49,6 @@ export function Slide1Hero() {
             Sin un espacio seguro, con prejuicios. Sin ayuda cercana.
           </p>
         </div>
-
-        <div
-          className={`transition-all duration-1000 delay-600 transform ${
-            visible ? "opacity-100 scale-100" : "opacity-0 scale-95"
-          }`}
-        >
-          <div className="flex justify-center gap-6">
-            <button className="px-10 py-4 text-lg bg-primary text-primary-foreground rounded-lg font-light hover:bg-primary/90 transition">
-              Conoce más
-            </button>
-            <button className="px-10 py-4 text-lg border border-border rounded-lg font-light hover:bg-card transition">
-              Documentación
-            </button>
-          </div>
-        </div>
       </div>
 
       <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">

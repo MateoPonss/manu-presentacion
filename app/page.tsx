@@ -43,10 +43,10 @@ export default function Home() {
           <Slide1Hero />
         </div>
         <div data-section="2">
-          <Slide2Problem />
+          <Slide3Solution />
         </div>
         <div data-section="3">
-          <Slide3Solution />
+          <Slide2Problem />
         </div>
         <ChatSimulation />
         <div data-section="4">
