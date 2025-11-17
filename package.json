@@ -24,6 +24,7 @@
     "tw-animate-css": "latest"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.17",
     "@types/node": "^22",
     "@types/react": "^19.0.6",
     "@types/react-dom": "^19.0.2",
